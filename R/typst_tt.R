@@ -177,10 +177,12 @@ typst_notes <- function(x, out) {
     return(out)
   }
 
+  # TODO: Check x to see if multipage = TRUE or "breakable:true" text is detected
+
   # Add footer structure
   ft <- "
     table.footer(
-      repeat: false,
+      repeat: true,
       // tinytable notes after
     ),
     "
